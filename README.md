@@ -1,16 +1,13 @@
-## Hi there 👋
+### A printmaker who writes code
 
-<!--
-**ragdanabdulbaqi-tech/ragdanabdulbaqi-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ragdan Abdulbaqi. Graphic artist, UI/UX designer and CTO, trained in printmaking at the Faculty of Fine Arts, Damascus University.
 
-Here are some ideas to get you started:
+Work here sits where type, print and the web meet:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Arabic and Latin type** in one design system
+- **Design tokens** that hold up in both scripts
+- **WordPress**, built by hand and measured
+
+**Start with** [bilingual-type-tokens](https://github.com/ragdanabdulbaqi-tech/bilingual-type-tokens), design tokens for setting Arabic and Latin side by side.
+
+[ragdanabdulbaqi.com](https://ragdanabdulbaqi.com) · [LinkedIn](https://www.linkedin.com/in/ragdan-abdulbaqi) · [Behance](https://www.behance.net/ragdanragdan)
